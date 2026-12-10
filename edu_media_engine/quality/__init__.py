@@ -1,0 +1,1 @@
+"""Educational media quality components."""

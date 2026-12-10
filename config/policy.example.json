@@ -1,0 +1,16 @@
+{
+  "minimum_independent_sources": 2,
+  "forbidden_depictions": [
+    {
+      "id": "private_individual",
+      "tag": "real_private_individual"
+    }
+  ],
+  "restricted_topics": [
+    {
+      "id": "medical_advice",
+      "tag": "medical_advice",
+      "minimum_independent_sources": 3
+    }
+  ]
+}
